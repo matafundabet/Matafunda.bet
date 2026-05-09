@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mata Funda Bet PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">⚽ Mata Funda Bet</div>
+
+  <div class="top-info">
+    <span>💰 Saldo: <strong id="saldo">300</strong></span>
+  </div>
+</header>
+
+<section class="login-area">
+  <input type="text" id="usuario" placeholder="Seu nome">
+  <button onclick="login()">Entrar</button>
+</section>
+
+<section class="admin-panel">
+  <h2>⚙️ Painel Admin</h2>
+
+  <input type="password" id="senhaAdmin" placeholder="Senha admin">
+  <button onclick="liberarAdmin()">Entrar no painel</button>
+
+  <div id="painel" style="display:none;">
+
+    <h3>Criar confronto</h3>
+
+    <input type="text" id="time1" placeholder="Time da casa">
+    <input type="text" id="time2" placeholder="Time visitante">
+    <input type="date" id="dataJogo">
+
+    <button onclick="criarJogo()">Adicionar confronto</button>
+
+    <h3>Atualizar placar</h3>
+
+    <input type="text" id="placarInput" placeholder="Ex: União 2x1 Flamengo">
+    <button onclick="atualizarPlacar()">Salvar placar</button>
+
+  </div>
+</section>
+
+<section>
+  <h2>🔥 Jogos</h2>
+  <div id="jogos" class="jogos"></div>
+</section>
+
+<section class="ranking">
+  <h2>🏆 Ranking</h2>
+  <ul id="ranking"></ul>
+</section>
+
+<section class="historico">
+  <h2>📜 Histórico</h2>
+  <ul id="historico"></ul>
+</section>
+
+<section class="placares">
+  <h2>⚽ Placares</h2>
+  <div id="placares"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
